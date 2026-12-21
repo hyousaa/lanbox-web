@@ -12,16 +12,16 @@
     "e2e": "playwright test"
   },
   "dependencies": {
-    "react": "^19.2.8",
-    "react-dom": "^19.2.8"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@playwright/test": "^1.63.0",
-    "@types/react": "^19.2.18",
+    "@playwright/test": "^1.66.1",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.2.7",
-    "@vitejs/plugin-react": "^6.1.1",
-    "oxlint": "^1.81.0",
-    "typescript": "^7.0.2",
-    "vite": "^8.3.0"
+    "@vitejs/plugin-react": "^6.3.1",
+    "oxlint": "^1.98.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
   }
 }
